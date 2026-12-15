@@ -1,0 +1,12 @@
+{
+  "description": "Tamper-evident screenshot proof \u2014 Chrome MV3 extension, offline, EN/HI/MR.",
+  "license": "MIT",
+  "name": "saboot-snap",
+  "private": true,
+  "scripts": {
+    "check": "node --check popup.js && node --check verify.js && node --check src/proof-core.js && node --check src/hash.js && node --check src/i18n.js",
+    "test": "node --test tests/proof.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

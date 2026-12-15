@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SabootSnap</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Saboot<span>Snap</span></h1>
+    <label class="lang">Language
+      <select id="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="mr">मराठी</option>
+      </select>
+    </label>
+  </header>
+  <p id="tagline" class="tagline"></p>
+  <button id="capture" class="primary"></button>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="result" hidden>
+    <img id="preview" alt="Stamped proof preview">
+    <div class="row">
+      <a id="dl-png" class="btn" download></a>
+      <a id="dl-json" class="btn" download></a>
+    </div>
+    <button id="copy" class="btn"></button>
+  </section>
+  <section class="chain">
+    <p><span id="chain-label"></span>: <strong id="chain-count">0</strong></p>
+    <p id="last-proof" class="mono"></p>
+  </section>
+  <p><a id="verify-link" href="verify.html" target="_blank" rel="noopener"></a></p>
+  <p id="honest" class="honest"></p>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

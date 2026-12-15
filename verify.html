@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SabootSnap — Verify a proof</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wide">
+  <header>
+    <h1>Saboot<span>Snap</span> Verify</h1>
+    <label class="lang">Language
+      <select id="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="mr">मराठी</option>
+      </select>
+    </label>
+  </header>
+  <p id="hint" class="tagline"></p>
+  <label class="file"><span id="image-label"></span><br><input id="image" type="file" accept="image/png,image/*"></label>
+  <label class="file"><span id="json-label"></span><br><input id="json" type="file" accept="application/json,.json"></label>
+  <button id="check" class="primary"></button>
+  <p id="verdict" class="verdict" role="status" aria-live="polite" hidden></p>
+  <pre id="detail" class="mono"></pre>
+  <p id="honest" class="honest"></p>
+</main>
+<script type="module" src="verify.js"></script>
+</body>
+</html>
